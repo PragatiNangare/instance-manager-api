@@ -73,7 +73,7 @@ Run: 20 simulated users, ramp-up 5/s, about 1 minute, API running in Docker with
 **Finding:** login and register were roughly 15 to 20 times slower than every other endpoint (about 220 to 240 ms against 12 to 15 ms). This is expected, because bcrypt is deliberately slow to make password cracking expensive. I kept the default cost factor for security. A sensible next step would be rate-limiting the auth endpoints.
 
 ![Locust results](docs/locust.png)
-**Finding:** `/auth/register` and `/auth/login` were far slower than every other endpoint, because bcrypt is deliberately CPU-expensive. (Describe what you changed or decided, e.g. tuning cost factor, and the effect.)
+**Finding:** `/auth/register` and `/auth/login` were far slower than every other endpoint, because bcrypt is deliberately CPU-expensive. 
 
 ## Project layout
 
