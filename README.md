@@ -1,5 +1,7 @@
 # Instance Manager API
 
+[![CI](https://github.com/PragatiNangare/instance-manager-api/actions/workflows/ci.yml/badge.svg)](https://github.com/PragatiNangare/instance-manager-api/actions)
+
 A REST API for managing virtual server instances, modelled on how cloud providers expose compute resources. Built with **Python 3.12, FastAPI, PostgreSQL, SQLAlchemy 2.0 and Alembic**, containerised with **Docker** and tested in **GitHub Actions** against a real PostgreSQL service.
 
 ## Features
